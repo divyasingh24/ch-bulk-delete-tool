@@ -125,7 +125,7 @@ try
 
     Log.Ok($"{matches.Count} {definition} entities match. IDs: {idsPath}");
     foreach (var m in matches.Take(10))
-        Log.Info($"  {m.Id}  {m.Identifier}  created {m.CreatedOn:yyyy-MM-dd}");
+        Log.Info($"  {m.Id}  {m.Identifier}  created {m.CreatedOn:yyyy-MM-dd HH:mm} UTC");
     if (matches.Count > 10) Log.Info($"  ... and {matches.Count - 10} more");
 
     var max = IntOpt("max", 1000);
