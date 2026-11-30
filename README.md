@@ -1,4 +1,4 @@
-# Content Hub Bulk Delete Tool
+﻿# Content Hub Bulk Delete Tool
 
 A small .NET 8 console app that **hard-deletes entities in Sitecore Content Hub safely**. You give it your instance, your credentials, an entity definition and a range. It finds the matching entities, **backs them up to CSV and JSON first**, asks you to confirm, and only then deletes them.
 
@@ -17,8 +17,8 @@ A small .NET 8 console app that **hard-deletes entities in Sitecore Content Hub 
 ## Quick start (Windows)
 
 ```powershell
-git clone https://github.com/<your-username>/contenthub-bulk-delete-tool.git
-cd contenthub-bulk-delete-tool
+git clone https://github.com/divyasingh24/ch-bulk-delete-tool.git
+cd ch-bulk-delete-tool
 .\run.ps1
 ```
 
