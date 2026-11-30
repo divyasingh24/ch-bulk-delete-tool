@@ -1,0 +1,18 @@
+name: build
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Build
+        run: dotnet build src/ContentHub.BulkDelete.csproj -c Release
+      - name: Help text runs
+        run: dotnet run --project src/ContentHub.BulkDelete.csproj -c Release --no-build -- --help
